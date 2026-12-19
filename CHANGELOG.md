@@ -26,3 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 ## [2.0.3] - 2026-10-09
 
 - Documentation and publishing changes
+
+## [2.0.4] - 2026-12-19
+
+- Upgraded outdated NPM packages / NPM security updates
