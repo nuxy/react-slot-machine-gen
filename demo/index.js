@@ -134,7 +134,6 @@ const Demo = function() {
   const clickEvent = () => setPlay(true);
   const mouseEvent = () => setPlay(false);
 
-
   return (
     <Fragment>
       <SlotMachine reels={reels} options={options} callback={callback} play={play} />
