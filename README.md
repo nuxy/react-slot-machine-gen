@@ -25,13 +25,7 @@ Checkout the [demo](https://nuxy.github.io/slot-machine-gen) for examples of use
 
 Add to an existing [React](https://reactjs.org) project using [YARN](https://yarnpkg.com).
 
-### React [v19](https://react.dev)
-
     $ yarn add react-slot-machine
-
-### React [v18](https://18.react.dev)
-
-    $ yarn add react-slot-machine@1.4
 
 ## Usage
 
@@ -78,6 +72,7 @@ const reels = [
 
   // add more reels ...
 ];
+
 export default function Demo() {
   const [play, setPlay] = useState(false);
 
