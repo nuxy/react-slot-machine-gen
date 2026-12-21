@@ -42,7 +42,6 @@
     "@babel/preset-react": "^8.1.5",
     "babel-loader": "^10.1.1",
     "eslint": "^10.17.0",
-    "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3"
   }
 }
