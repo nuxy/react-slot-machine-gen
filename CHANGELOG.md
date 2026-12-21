@@ -39,3 +39,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 - Removed deprecated package (mini-css-extract-plugin)
 - Removed unused package (css-loader)
 - Removed unused package (@node-minify)
+
+## [2.1.1] - 2026-12-22
+
+- Removed webpack (bundled with CLI)
+- Removed @babel/core (bundled with CLI)
+- Removed unused presets
