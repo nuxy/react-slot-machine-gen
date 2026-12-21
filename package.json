@@ -44,8 +44,5 @@
     "eslint": "^10.17.0",
     "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3"
-  },
-  "overrides": {
-    "got": "^12.0.0"
   }
 }
