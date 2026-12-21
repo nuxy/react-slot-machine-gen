@@ -6,7 +6,7 @@
   "scripts": {
     "build": "babel src -s -D -d dist",
     "lint": "eslint src",
-    "prepack": "npm run build",
+    "prepack": "npm run lint && npm run build && npm run webpack",
     "webpack": "webpack-cli ./demo/index.js --config demo/webpack.config.js --output-path demo/assets",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -36,6 +36,7 @@
   },
   "devDependencies": {
     "@babel/cli": "^8.1.8",
+    "@babel/eslint-parser": "^8.1.8",
     "@babel/preset-react": "^8.1.5",
     "babel-loader": "^10.1.1",
     "eslint": "^10.17.0",
